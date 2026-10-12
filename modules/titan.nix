@@ -4,6 +4,7 @@
     includes = [
       den.aspects.desktop
       den.aspects.niri
+      den.aspects.greeter
       den.aspects.services
       den.aspects.dev-tools
       den.aspects.nh
